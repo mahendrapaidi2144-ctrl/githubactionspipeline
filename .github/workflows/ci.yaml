@@ -1,0 +1,20 @@
+name: Basic Linux Commands
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  linux-commands:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Run basic Linux commands
+        run: |
+          echo "Hello from GitHub Actions"
+          pwd
+          ls -la
+          uname -a
